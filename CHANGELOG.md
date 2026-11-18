@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-17
+
+### Added
+- Google Tag Manager (container `GTM-PC7HS94Z`) on every page, for Google Analytics data collection. The loader script sits at the top of `<head>` and the `<noscript>` fallback sits right after `<body>`.
+
 ## 2026-10-29
 
 ### Added
