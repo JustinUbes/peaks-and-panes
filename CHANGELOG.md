@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-30
+
+### Changed
+- Business phone number updated to (267) 642-3959 on every page: the homepage call button and banner alt text, the Contact, Emergency and Accessibility pages, and the `telephone` field in each page's structured data.
+- Social share image (`assets/images/Website_picture_2.png`) redrawn with the new phone number.
+
 ## 2026-11-17
 
 ### Added
